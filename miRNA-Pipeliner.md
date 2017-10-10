@@ -3,7 +3,7 @@
 **2015** https://doi.org/10.1093/bib/bbv019
 
 **Example Data**  
-Mus Musculus  
+_Mus Musculus_  
 https://www.encodeproject.org/experiments/ENCSR912ATB/
 
 **miRNA Challenges**
